@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "368620714381",
+    "project_id": "equalife-d81a9",
+    "storage_bucket": "equalife-d81a9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:368620714381:android:78eef7eb8cc3c06988e5c4",
+        "android_client_info": {
+          "package_name": "com.example.equalife"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "368620714381-32sis5brkkol6b5js082t5hihm3nklov.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.equalife",
+            "certificate_hash": "6883d7c9f5721770e148f3512203d88c8622dc75"
+          }
+        },
+        {
+          "client_id": "368620714381-2fsdekg7m0u484hb01m961l28gdrjves.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMtV_yk5n0o5HThZmRGM1u6jZ4obPzyXE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "368620714381-2fsdekg7m0u484hb01m961l28gdrjves.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
